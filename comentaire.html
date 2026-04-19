@@ -1,0 +1,47 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title> commentaire</title>
+<script>
+function message(){
+alert("Merci d'avoir répondu !");
+return true;}
+</script>
+</head>
+
+<body>
+<br>
+<br>
+<h1>Avez vous des commentaires ? </h1>
+<br>
+<br>
+<form method="post" onsubmit="message()">
+<hr>
+Comment avez vous trouver ce site ?
+très intéressant<input name="note" type="checkbox" value="tb">
+intéressant<input name"note" type="checkbox" value="b">
+peu intéressant<input name"note" type="checkbox" value="pb">
+inintéressant<input name"note" type="checkbox" value="n">
+</hr>
+<br>
+<br>
+<hr>
+Qui êtes vous ?
+<select name="vous">
+<option>Un membre du groupe</option>
+<option>Un élève</option>
+<option>Un professeur</option>
+<option>Autre</option>
+</select>
+</hr>
+<br>
+<br>
+Si vous souhaitez laisser un commentaire :
+<textarea name="commentaire">
+</textarea>
+<br>
+Merci <input type="submit" value="Valider">
+<input type="reset" value="Recommencer">
+</form>
+</body>
+</html>
